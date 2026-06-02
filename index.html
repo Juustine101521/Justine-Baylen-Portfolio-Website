@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – UI/UX Designer & Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  
+  <nav id="navbar">
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span class="hamburger"></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#project">Project</a></li>
+    </ul>
+    <div class="nav-resume">
+      <button id="resumeBtn" type="button" class="btn-resume">Resume</button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="hero-tag">UI/UX Designer & Front-End Dev</div>
+      <h1 class="hero-heading">Hi There, I'm</h1>
+      <h1 class="hero-name">
+        Justine Baylen
+        <span class="shimmer-overlay"></span>
+      </h1>
+      <p class="hero-desc">
+        I genuinely believe good design should feel <span>effortless</span>. I bridge the gap between visual aesthetics and technical execution, turning real user feedback into intuitive, purposeful digital experiences.
+      </p>
+      <div class="hero-actions">
+        <a href="#project" class="btn-primary"><span>View My Projects</span></a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="geo-circle-1"></div>
+      <div class="geo-circle-2"></div>
+      <div class="geo-dot"></div>
+      <div class="geo-dot"></div>
+      <div class="geo-dot"></div>
+      <div class="geo-line"></div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-bg"></div>
+        <div class="hero-photo-card">
+          <div class="icon">💡</div>
+          <div class="card-text">
+            <div class="top">Effortless UX</div>
+            <div class="bot">Bridging design & code</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="typewriter-wrap">
+        <div class="tw-dot"></div>
+        <div class="tw-text" id="twText">Front-End Developer</div><span class="tw-cursor"></span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <div class="scroll-label">Scroll</div>
+    </div>
+  </section>
+
+  <section class="expertise" id="expertise">
+    <div class="expertise-header">
+      <h2 class="section-title">My Expertise</h2>
+      <p class="section-desc">
+        I combine technical proficiency with creative design to build engaging and functional digital experiences. Here is a breakdown of my core skills and tools.
+      </p>
+    </div>
+
+    <div class="expertise-scroll-container">
+      <div class="expertise-track">
+        <div class="expertise-card">
+          <div class="icon">💻</div>
+          <h3>Programming & Backend</h3>
+          <p>Python (Django), Java, Node.js</p>
+        </div>
+        <div class="expertise-card">
+          <div class="icon">🌐</div>
+          <h3>Frontend & Web Development</h3>
+          <p>HTML, CSS, JavaScript, React.js, Tailwind CSS, Responsive Design</p>
+        </div>
+        <div class="expertise-card">
+          <div class="icon">✨</div>
+          <h3>UI/UX Design</h3>
+          <p>Figma, Wireframing, User Research, Interactive Prototyping</p>
+        </div>
+        <div class="expertise-card">
+          <div class="icon">🎨</div>
+          <h3>Graphic & Game Art</h3>
+          <p>Photoshop, Canva, Ibis Paint, Aseprite</p>
+        </div>
+        <div class="expertise-card">
+          <div class="icon">🛠️</div>
+          <h3>Tools & Software</h3>
+          <p>VS Code, PyCharm, MS Office (Word, PowerPoint, Excel), CapCut</p>
+        </div>
+      </div>
+    </div>
+    <div class="expertise-dots" id="expertiseDots" aria-hidden="false"></div>
+  </section>
+
+  <section class="projects-section" id="project">
+    <div class="projects-bg-top"></div>
+    <div class="projects-container">
+      <div class="projects-header">
+        <div class="section-eyebrow">Featured Works</div>
+        <h2 class="section-title">Project Gallery</h2>
+        <p class="section-desc">
+          A collection of selected projects showcasing my skills and experience.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        
+        <div class="project-card" data-src="coffee-flight.html" data-category="Full-Stack Mobile / UI/UX" data-overview="HireNFix is a mobile-based service marketplace designed to seamlessly connect Residents in Valenzuela City with local service providers. Tailored for individual freelancers, the platform highlights providers based on their specific job descriptions rather than formal business names. It features a secure e-wallet payment system integrated via the PayMongo API" tabindex="0">
+          <div class="project-img-wrap">
+              <img src="Logo1.jpeg" alt="HireNFix logo" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23f6f6f6%22/><text x=%2230%25%22 y=%2255%25%22 font-size=%2224%22 fill=%22%23666%22>HireNFix logo not found</text></svg>'">
+          </div>
+          <div class="project-content">
+            <div class="project-info">
+              <h3 class="project-title">HireNFix</h3>
+              <p class="project-tags">Full-Stack Mobile / UI/UX</p>
+            </div>
+            <a href="gallery.html" class="project-btn" aria-label="Open HireNFix preview">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-src="Coffee Flight/index.html" data-category="Web Design / Frontend" data-overview="Coffee Flight is a kiosk-style web application designed to streamline point-of-sale transactions. The platform provides an intuitive, self-service interface that allows users to quickly and efficiently generate digital e-receipts, ensuring a seamless checkout experience while modernizing transaction tracking." data-tech="HTML|CSS|JavaScript">
+          <div class="project-img-wrap">
+            <img src="Logo2.jpg" alt="Coffee Flight logo" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23f6f6f6%22/><text x=%2220%25%22 y=%2255%25%22 font-size=%2220%22 fill=%22%23666%22>Coffee Flight logo not found</text></svg>'">
+          </div>
+          <div class="project-content">
+            <div class="project-info">
+              <h3 class="project-title">Coffee Flight</h3>
+              <p class="project-tags">Web Design / Frontend</p>
+            </div>
+            <a href="Coffee Flight/index.html" class="project-btn" aria-label="Open Coffee Flight preview">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-src="WEBSITE/index.html" data-category="Web Design / UI" data-overview="Coffee Website is a digital storefront featuring an integrated online ordering system. Designed to enhance the customer experience, the platform allows users to effortlessly browse the menu, customize their selections, and place orders directly through a clean, responsive interface, bridging the gap between beautiful web design and practical e-commerce functionality." tabindex="0">
+          <div class="project-img-wrap">
+            <img src="Logo3.jpg" alt="Coffee Website thumbnail" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23f6f6f6%22/><text x=%2220%25%22 y=%2255%25%22 font-size=%2220%22 fill=%22%23666%22>Thumbnail not found</text></svg>'">
+          </div>
+          <div class="project-content">
+            <div class="project-info">
+              <h3 class="project-title">Coffee Website</h3>
+              <p class="project-tags">Web Design / UI</p>
+            </div>
+            <a href="WEBSITE/index.html" class="project-btn" aria-label="Open Coffee Website preview">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="UI/UX Prototype / Wireframe" data-overview="Comsigns is a comprehensive UI/UX wireframe for a mobile application designed to bridge communication barriers. The prototype envisions an intuitive accessibility tool that analyzes and translates hand gestures in real-time, helping users seamlessly understand and interact using sign language through a clean, user-centric interface." tabindex="0">
+          <div class="project-img-wrap">
+            <img src="Logo4.jpg" alt="Comsigns thumbnail" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23f6f6f6%22/><text x=%2220%25%22 y=%2255%25%22 font-size=%2220%22 fill=%22%23666%22>Thumbnail not found</text></svg>'">
+          </div>
+          <div class="project-content">
+            <div class="project-info">
+              <h3 class="project-title">Comsigns</h3>
+              <p class="project-tags">UI/UX Prototype / Wireframe</p>
+            </div>
+            <a href="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2F0dZ9MO5cHzyrLmsAKvuKpp%2FHCI%3Fnode-id%3D2-213%26p%3Df%26t%3Dn25yRySiQiIfAn1G-1%26scaling%3Dscale-down%26content-scaling%3Dfixed%26page-id%3D0%253A1%26starting-point-node-id%3D2%253A324" class="project-btn" aria-label="Open Comsigns preview">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-backdrop" id="projectBackdrop"></div>
+    <div class="project-modal-content" role="dialog" aria-modal="true" aria-label="Project preview">
+      <button id="projectClose" class="project-close" aria-label="Close project">✕</button>
+      <div class="project-modal-preview">
+        <div class="project-iframe-wrap">
+          <iframe id="projectFrame" src="about:blank" frameborder="0" title="Project preview"></iframe>
+        </div>
+      </div>
+      <div class="project-modal-info">
+        <div class="project-modal-info-inner">
+          <h3 id="projectModalTitle" class="project-title">Project Title</h3>
+          <p id="projectModalTags" class="project-tags">Category / Tags</p>
+          <div id="projectModalTech" class="project-tech">Technologies Used</div>
+          <div id="projectModalDesc" class="project-desc">Short project description goes here. Add more details by using data attributes on the project card.</div>
+          <div id="projectModalFeatures" class="project-features"></div>
+          <div id="projectModalRole" class="project-role"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="resume-modal" id="resumeModal" aria-hidden="true">
+    <div class="resume-backdrop" id="resumeBackdrop"></div>
+    <div class="resume-modal-content" role="dialog" aria-modal="true" aria-label="Resume preview">
+      <div class="resume-toolbar">
+        <button id="resumeClose" class="icon-btn" aria-label="Close resume">✕</button>
+        <div class="resume-toolbar-actions">
+          <button id="zoomOut" class="icon-btn" aria-label="Zoom out">−</button>
+          <button id="zoomIn" class="icon-btn" aria-label="Zoom in">＋</button>
+          <a id="downloadResume" class="btn-resume" href="Baylen-CV.pdf" download>Download</a>
+        </div>
+      </div>
+      <div class="resume-iframe-wrap">
+        <div class="resume-iframe-inner" id="resumeInner">
+          <iframe id="resumeFrame" src="Baylen-CV.pdf" frameborder="0" title="Resume preview"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2 class="footer-name">Justine Rhain S. Baylen</h2>
+          <p class="footer-tagline">Designing and developing digital experiences with creativity and purpose.</p>
+        </div>
+
+        <div class="footer-nav">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#project">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <div class="footer-social">
+            <a href="mailto:[justinebaylen109@gmail.com]" aria-label="Email Me">Email</a>
+            <a href="https://www.facebook.com/justine.baylen.3" target="_blank" aria-label="Facebook Profile">Facebook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Justine Rhain S. Baylen. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

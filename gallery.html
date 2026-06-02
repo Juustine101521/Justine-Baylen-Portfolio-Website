@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    /* Pulling in your existing color variables to match your brand */
+    :root { --coral: #D85A30; --dark: #1A1210; --cream: #FDF6F0; }
+    
+    body { 
+      font-family: 'DM Sans', sans-serif; 
+      background: var(--cream); 
+      color: var(--dark); 
+      padding: 40px 80px; 
+      margin: 0;
+    }
+    
+    .back-btn { 
+      display: inline-block; 
+      margin-bottom: 40px; 
+      text-decoration: none; 
+      color: var(--coral); 
+      font-weight: 500; 
+      font-size: 14px;
+      transition: transform 0.2s;
+    }
+    .back-btn:hover { transform: translateX(-4px); }
+
+    .gallery-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    /* CSS Grid to automatically arrange your images */
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .image-grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+      object-fit: cover;
+    }
+
+    .image-grid img:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 768px) {
+      body { padding: 30px 24px; }
+      .image-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="image-grid">
+      <img src="Image/img1.jpg" alt="Graphic Design Project 1" loading="lazy">
+      <img src="Image/img2.jpg" alt="Graphic Design Project 2" loading="lazy">
+      <img src="Image/img3.jpg" alt="Graphic Design Project 3" loading="lazy">
+      <img src="Image/img4.jpg" alt="Graphic Design Project 4" loading="lazy">
+      <img src="Image/img5.jpg" alt="Graphic Design Project 5" loading="lazy">
+      <img src="Image/img6.jpg" alt="Graphic Design Project 6" loading="lazy">
+      <img src="Image/img7.jpg" alt="Graphic Design Project 7" loading="lazy">
+      <img src="Image/img8.jpg" alt="Graphic Design Project 8" loading="lazy">
+      <img src="Image/img9.jpg" alt="Graphic Design Project 9" loading="lazy">
+      <img src="Image/img10.jpg" alt="Graphic Design Project 10" loading="lazy">
+      <img src="Image/img11.jpg" alt="Graphic Design Project 11" loading="lazy">
+      <img src="Image/img12.jpg" alt="Graphic Design Project 12" loading="lazy">
+      <img src="Image/img13.jpg" alt="Graphic Design Project 13" loading="lazy">
+      <img src="Image/img14.jpg" alt="Graphic Design Project 14" loading="lazy">
+      <img src="Image/img15.jpg" alt="Graphic Design Project 15" loading="lazy">
+      <img src="Image/img16.jpg" alt="Graphic Design Project 16" loading="lazy">
+      <img src="Image/img17.jpg" alt="Graphic Design Project 17" loading="lazy">
+      <img src="Image/img18.jpg" alt="Graphic Design Project 18" loading="lazy">
+      <img src="Image/img19.jpg" alt="Graphic Design Project 19" loading="lazy">
+      <img src="Image/img20.jpg" alt="Graphic Design Project 20" loading="lazy">
+    
+  </div>
+
+</body>
+</html>
